@@ -1,0 +1,35 @@
+province,region,transport_cost_yuan_per_tkm,emission_factor_kgco2_per_t
+Shanghai,east,0.37733,26.579486
+Yunnan,west,0.42012,29.92927
+Inner Mongolia,west,0.42012,29.92927
+Beijing,east,0.37733,26.579486
+Taiwan,east,0.37733,26.579486
+Jilin,east,0.37733,26.579486
+Sichuan,west,0.42012,29.92927
+Tianjin,east,0.37733,26.579486
+Ningxia,west,0.42012,29.92927
+Anhui,central,0.389,28.839481
+Shandong,east,0.37733,26.579486
+Shanxi,central,0.389,28.839481
+Guangdong,east,0.37733,26.579486
+Guangxi,west,0.42012,29.92927
+Xinjiang,west,0.42012,29.92927
+Jiangsu,east,0.37733,26.579486
+Jiangxi,central,0.389,28.839481
+Hebei,east,0.37733,26.579486
+Henan,central,0.389,28.839481
+Zhejiang,east,0.37733,26.579486
+Hainan,east,0.37733,26.579486
+Hubei,central,0.389,28.839481
+Hunan,central,0.389,28.839481
+Macao,east,0.37733,26.579486
+Gansu,west,0.42012,29.92927
+Fujian,east,0.37733,26.579486
+Xizang,west,0.42012,29.92927
+Guizhou,west,0.42012,29.92927
+Liaoning,east,0.37733,26.579486
+Chongqing,west,0.42012,29.92927
+Shaanxi,west,0.42012,29.92927
+Qinghai,west,0.42012,29.92927
+Hong Kong,east,0.37733,26.579486
+Heilongjiang,east,0.37733,26.579486
