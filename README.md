@@ -5,6 +5,11 @@ Minimal data and optimization code for the evidence release
 and phased capacity planning for a construction and demolition waste (CDW)
 reverse-logistics network.
 
+**Published article:** Cao, J.X. (2026). *Planning construction and demolition
+waste treatment networks under uncertainty: Stochastic location and phased
+capacity decisions.* Socio-Economic Planning Sciences, 102661.
+https://doi.org/10.1016/j.seps.2026.102661
+
 This repository contains only computational inputs and core optimization
 code. It does not contain the manuscript, figures, figure-generation code,
 submission files, or proprietary solver software.

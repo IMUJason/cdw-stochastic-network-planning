@@ -8,6 +8,17 @@ authors:
 version: 2.2.0
 date-released: 2026-07-13
 repository-code: "https://github.com/IMUJason/cdw-stochastic-network-planning"
+doi: 10.1016/j.seps.2026.102661
+preferred-citation:
+  type: article
+  title: "Planning construction and demolition waste treatment networks under uncertainty: Stochastic location and phased capacity decisions"
+  journal: "Socio-Economic Planning Sciences"
+  year: 2026
+  article-number: "102661"
+  doi: 10.1016/j.seps.2026.102661
+  authors:
+    - family-names: Cao
+      given-names: Jin Xin
 keywords:
   - construction and demolition waste
   - facility location
