@@ -182,5 +182,36 @@ data licenses before declaring the repository openly reusable.
 
 ## Citation
 
-Citation metadata are provided in `CITATION.cff`. A permanent repository DOI
-should be added after archiving a tagged release.
+**Any use of the data or code in this repository must cite the associated
+article.** Please cite:
+
+> Jin Xin Cao,
+> Planning construction and demolition waste treatment networks under
+> uncertainty: Stochastic location and phased capacity decisions,
+> Socio-Economic Planning Sciences,
+> Volume 108,
+> 2027,
+> 102661,
+> ISSN 0038-0121,
+> https://doi.org/10.1016/j.seps.2026.102661.
+> (https://www.sciencedirect.com/science/article/pii/S003801212600248X)
+
+BibTeX:
+
+```bibtex
+@article{Cao2027CDW,
+  author  = {Cao, Jin Xin},
+  title   = {Planning construction and demolition waste treatment networks
+             under uncertainty: Stochastic location and phased capacity
+             decisions},
+  journal = {Socio-Economic Planning Sciences},
+  volume  = {108},
+  year    = {2027},
+  pages   = {102661},
+  issn    = {0038-0121},
+  doi     = {10.1016/j.seps.2026.102661}
+}
+```
+
+Machine-readable metadata (including the `preferred-citation` entry) are
+provided in `CITATION.cff`.

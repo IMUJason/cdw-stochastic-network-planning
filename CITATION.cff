@@ -13,9 +13,12 @@ preferred-citation:
   type: article
   title: "Planning construction and demolition waste treatment networks under uncertainty: Stochastic location and phased capacity decisions"
   journal: "Socio-Economic Planning Sciences"
-  year: 2026
+  volume: "108"
+  year: 2027
   article-number: "102661"
+  issn: "0038-0121"
   doi: 10.1016/j.seps.2026.102661
+  url: "https://www.sciencedirect.com/science/article/pii/S003801212600248X"
   authors:
     - family-names: Cao
       given-names: Jin Xin
